@@ -1,6 +1,4 @@
-<p align="center"><img src="logo.svg" width="96" alt="Ostrakon OSINT"></p>
-
-# Ostrakon OSINT
+<p align="center"><img src="banner.svg" width="100%" alt="Ostrakon OSINT"></p>
 
 OSINT and blockchain analyst. I follow stolen crypto across public ledgers and publish what the evidence supports.
 Every conclusion is graded, every dead end is written down.
